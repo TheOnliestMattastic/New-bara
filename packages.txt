@@ -1,0 +1,50 @@
+# Terminal Utils
+bat
+fzf
+nerd-fonts
+tealdeer
+yazi
+zoxide
+
+# Developer Tools
+gh
+lazygit
+neovim
+shellcheck
+shfmt
+stow
+wezterm
+
+# System Monitors
+htop
+nvtop
+
+# Network & Security
+brave-browser
+discord
+keepassxc
+syncthing
+rclone
+tailscale
+trayscale
+vorta
+
+# Media Tools
+blender
+krita
+inkscape
+vlc
+
+# Terminal Fun
+cbonsai
+cowsay
+figlet
+fortune
+lolcat
+toilet
+
+# Personal apps & drivers
+displaylink
+gnucash
+godot
+retroarch
